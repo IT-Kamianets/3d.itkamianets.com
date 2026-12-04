@@ -17,7 +17,7 @@ import {
 } from '@wawjs/ngx-default';
 import { provideNgxCore } from '@wawjs/ngx-core';
 import { ProvideTranslateConfig, provideTranslate } from '@wawjs/ngx-translate';
-import { provideNgxUi } from '@wawjs/ngx-ui';
+import { provideNgxUi, provideStartup } from '@wawjs/ngx-ui';
 import { environment } from '../environments/environment';
 import { routes } from './app.routes';
 import { BootstrapService } from './feature/bootstrap/bootstrap.service';
@@ -74,6 +74,10 @@ export const appConfig: ApplicationConfig = {
 			deps: [BootstrapService],
 			multi: true,
 		},
+		// Startup screen: shown only when the saved language differs from the prerendered one (see
+		// index.html), so a reload in English never shows the Ukrainian page first. It is released
+		// after the first render, which already has the saved language.
+		provideStartup(),
 	],
 };
 

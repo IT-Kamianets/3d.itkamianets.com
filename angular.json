@@ -59,8 +59,11 @@
 								"output": "/i18n/"
 							}
 						],
-						"styles": ["node_modules/@wawjs/ngx-ui/styles.css",
-					"src/styles.scss"],
+						"styles": [
+							"node_modules/@wawjs/ngx-ui/styles.css",
+							"node_modules/@wawjs/ngx-ui/startup.css",
+							"src/styles.scss"
+						],
 						"server": "src/main.server.ts",
 						"outputMode": "server",
 						"security": {
