@@ -25,7 +25,7 @@ Each layer uses only the layers above it in this list. Game rules never go into 
 
 **Add a package to an existing Unity project.** In Unity, `Window › Package Manager › + › Add package from git URL`, then paste the package's git URL. Add its dependencies first: each package below lists its install order. The URLs below are pinned to each package's release tag (`#vX.Y.Z`); a package without a tag yet has a plain URL, which follows `master`. Every package also declares its engine dependencies in `package.json`, so once the packages are on the OpenUPM registry (scope `com.itkamianets`, coming soon) Unity resolves the whole tree.
 
-**Recommended Unity version: 6000.6.8f1.** The engine packages and the games built on them are tested on this editor, so using it keeps your project aligned with them. It is a suggestion, not a requirement: any Unity 6000.6 editor works, and a different version is at your own risk.
+**Recommended Unity version: 6000.6.12f1.** The engine packages and the games built on them are tested on this editor, so using it keeps your project aligned with them. It is a suggestion, not a requirement: any Unity 6000.6 editor works, and a different version is at your own risk.
 
 **Name your own packages** `<game>-<part>`, with the Unity package id `com.itkamianets.<game>-<part>`. A new game usually starts with the interface (`<game>-menus`, `<game>-hud`) and the gameplay (`<game>-core`, `<game>-maps`). A package that more than one game could use belongs in the engine instead.
 

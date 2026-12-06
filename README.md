@@ -99,7 +99,7 @@ The built site ends up in `dist/app/browser`. The production domain is in `CNAME
 
 ### Recommended Unity version
 
-We recommend Unity 6000.6.8f1. It's a suggestion, not a requirement. If it changes, update it in three places: `src/data/docs/docs.json` (Installation, Requirements, and its Ukrainian text in `src/i18n/ua.json`), the "Using packages" text in `tools/catalog/generate-packages-md.mjs`, and `src/assets/llms.txt`. Package entries keep the minimum version line (`Unity 6000.6`).
+We recommend Unity 6000.6.12f1. It's a suggestion, not a requirement. If it changes, update it in three places: `src/data/docs/docs.json` (Installation, Requirements, and its Ukrainian text in `src/i18n/ua.json`), the "Using packages" text in `tools/catalog/generate-packages-md.mjs`, and `src/assets/llms.txt`. Package entries keep the minimum version line (`Unity 6000.6`).
 
 ### Editing content
 
