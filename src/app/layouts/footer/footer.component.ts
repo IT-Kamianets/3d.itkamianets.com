@@ -29,6 +29,7 @@ export class FooterComponent {
 		{ label: 'Start a game', path: '/docs/start-a-game' },
 		{ label: 'Installation', path: '/docs/installation' },
 		{ label: 'Architecture', path: '/docs/architecture' },
+		{ label: 'Development phases', path: '/docs/development-phases' },
 		{ label: 'Examples', path: '/docs/examples' },
 	];
 	protected readonly companyDescription = computed(() =>

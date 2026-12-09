@@ -18,6 +18,7 @@ const staticRoutes = [
 	'/docs/start-a-game',
 	'/docs/installation',
 	'/docs/architecture',
+	'/docs/development-phases',
 	'/docs/examples',
 	'/development',
 	'/constructors',

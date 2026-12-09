@@ -60,6 +60,11 @@
 			"description": "Три шари IT Kamianets 3D Engine, потік сцен через схему та граф залежностей пакетів.",
 			"image": "https://3d.itkamianets.com/seo/architecture.jpg"
 		},
+		"/docs/development-phases": {
+			"title": "Етапи розробки",
+			"description": "Чотири етапи, за які гра на IT Kamianets 3D Engine отримує моделі: план, референсні зображення, 3D-моделі та інтеграція в гру.",
+			"image": "https://3d.itkamianets.com/seo/docs.jpg"
+		},
 		"/docs/examples": {
 			"title": "Приклади",
 			"description": "Приклади сцен і робочих процесів IT Kamianets 3D Engine: від скану кімнати до документа сцени.",

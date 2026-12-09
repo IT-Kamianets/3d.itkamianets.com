@@ -672,6 +672,136 @@
 			}
 		]
 	},
+	"phases": {
+		"title": "Development phases",
+		"lead": "A game on the engine gets its models in four phases. Each phase ends with something to check, so the game keeps working while the art is made.",
+		"sections": [
+			{
+				"title": "Before phase 1: a playable game",
+				"blocks": [
+					{
+						"type": "p",
+						"text": "Start with a game that plays from start to finish with placeholders: boxes, capsules and flat colours made from primitives. Rules, menus and the HUD come first; models never block them."
+					},
+					{
+						"type": "links",
+						"items": [
+							{
+								"label": "Start a game",
+								"path": "/docs/start-a-game",
+								"text": "clone a starter and add the engine packages."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Phase 1: Plan the models",
+				"blocks": [
+					{
+						"type": "p",
+						"text": "Decide what the first release needs, and get the game ready to take a model in place of every placeholder."
+					},
+					{
+						"type": "ul",
+						"items": [
+							"A model list: every model with its id (`group/name`), what it is, its size in metres, a short brief, and a triangle and texture budget.",
+							"An art direction: the studio style, the game’s own style line, its colours and accent, and how each kind of object looks.",
+							"A slot for every model in `assetra.json`, with `bounds` and a placeholder, so the game and every tool know what is missing.",
+							"The game loads `Assets/Models/<group>/<name>.glb` when it exists and falls back to the placeholder when it does not."
+						]
+					},
+					{
+						"type": "p",
+						"text": "Done when the owner approves the list and the style, and the game still plays with every slot empty."
+					}
+				]
+			},
+			{
+				"title": "Phase 2: Reference images",
+				"blocks": [
+					{
+						"type": "p",
+						"text": "Make one image per model from the studio style line, the game’s style line and the brief: one whole object from a three-quarter front view on a plain background. Save it as `reference.png`, with its prompt in `prompt.txt`, in the model’s working folder `Art/Models/<group>/<name>/`."
+					},
+					{
+						"type": "ul",
+						"items": [
+							"Look at all the images side by side. Objects that do different jobs, such as two stores or a hall and a barracks, must not look alike from a distance.",
+							"Redo the images that fail, and keep the old ones as `-v1` to compare.",
+							"When a choice is hard to explain in words, generate both variants and let the owner pick from the images."
+						]
+					},
+					{
+						"type": "p",
+						"text": "Done when every model has an approved reference image. This is the cheapest phase to redo, so reject bad images here."
+					}
+				]
+			},
+			{
+				"title": "Phase 3: 3D models",
+				"blocks": [
+					{
+						"type": "p",
+						"text": "Turn each reference image into a 3D model with a 3D generator, for example Meshy (its command line for objects, its website for characters). Keep the raw output in the working folder; it does not go into `Assets/Models` yet."
+					},
+					{
+						"type": "ul",
+						"items": [
+							"Generate a few tries and keep the one closest to the reference.",
+							"Characters are rigged in this phase; animations and the animator are separate work after it.",
+							"Fix what the image got wrong for a 3D world, such as a pole that would block a door."
+						]
+					},
+					{
+						"type": "p",
+						"text": "Done when every model has a generated GLB the owner accepts."
+					}
+				]
+			},
+			{
+				"title": "Phase 4: Into the game",
+				"blocks": [
+					{
+						"type": "ul",
+						"items": [
+							"Optimize in Blender to the model’s budget: metres, +Y up, +Z front, a bottom-centre pivot, textures embedded, at most 7 MB.",
+							"Check it against its slot: the size fits `bounds`, the look matches the reference, nothing floats or is missing.",
+							"Export it to `Assets/Models/<group>/<name>.glb` and set the slot’s `source` in `assetra.json`.",
+							"Rebuild the scene and play: the model takes the place of its placeholder."
+						]
+					},
+					{
+						"type": "p",
+						"text": "Done when every model of the first release is in the game and a release build plays with them."
+					}
+				]
+			},
+			{
+				"title": "Rules for every phase",
+				"blocks": [
+					{
+						"type": "ul",
+						"items": [
+							"Commit and push each finished step, so every machine and every agent sees the same state.",
+							"Write decisions down: the plan says what the owner decided and when.",
+							"The tools named here are suggestions. Any image generator, 3D generator or hand modelling works if the result fits the slot."
+						]
+					},
+					{
+						"type": "links",
+						"items": [
+							{
+								"label": "Architecture",
+								"path": "/docs/architecture",
+								"text": "where a game keeps its models and how a model is made."
+							}
+						]
+					}
+				]
+			}
+		]
+	},
 	"examples": {
 		"title": "Examples",
 		"lead": "Games and workflows the packages are built for.",
