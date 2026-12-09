@@ -450,7 +450,7 @@ What things are: models, materials, textures and sounds described as JSON asset 
 - Placeholders: a box, sphere or capsule with a color, sized to the bounds, shown while loading or when a file is missing.
 - Rules per kind: a material needs material, a texture or sound needs source, a model needs source or placeholder.
 - An example library with real files: a 1 m crate (GLB), a wood texture (PNG), a footstep (WAV) and a barrel with only a placeholder.
-- Production briefs (1.1.0): an asset's production has brief, budget, textureSize, rigged, generator and notes; the library's production has style and workDir. Engines ignore them; 3d-model-tools and 3d-unity-graybox read them.
+- Production briefs (1.1.0): an asset's production has brief, budget, textureSize, rigged, generator and notes; the library's production has style and workDir. Engines ignore them; people and agents who make the models read them.
 - A 1.1.0 example library with a barrier slot waiting for its model and a rigged runner made with Meshy.
 
 **API:**
@@ -1405,7 +1405,7 @@ Build a game's first playable from Unity primitives: stable asset ids on everyth
 
 **Purpose.** A first playable made of cubes and cylinders should not need rewriting when real models arrive. This package tags every stand-in with the id of what it stands for, so a model can replace the primitive without touching gameplay, and it keeps scene builders short enough to run again at any time to rebuild a level from scratch.
 
-**Usage.** Add AssetIdTag to anything that will later get a model and set its Id, for example props/chest. In an Editor script that builds a scene, make materials with GrayboxBuilder.Mat, floors and walls with Box, decoration with Prim and signs with Text. Mat saves a material under Assets/Materials (or the folder you pass) and updates it on the next run, and it needs the Universal Render Pipeline. GrayboxBuilder is Editor code; AssetIdTag and the WorldText shader are the runtime part. For models, Tools › ITKP › Models › Update assetra.json from Open Scenes turns every tag into a 3d-asset-schema slot sized to its placeholder, and Swap Placeholders for Models in Open Scenes puts each finished model (Assets/Models/<id>.glb) in place of its primitives.
+**Usage.** Add AssetIdTag to anything that will later get a model and set its Id, for example props/chest. In an Editor script that builds a scene, make materials with GrayboxBuilder.Mat, floors and walls with Box, decoration with Prim and signs with Text. Mat saves a material under Assets/Materials (or the folder you pass) and updates it on the next run, and it needs the Universal Render Pipeline. GrayboxBuilder is Editor code; AssetIdTag and the WorldText shader are the runtime part.
 
 **Includes:**
 
@@ -1416,9 +1416,6 @@ Build a game's first playable from Unity primitives: stable asset ids on everyth
 - GrayboxBuilder.Text: a line of text in the world (a TextMesh) for a sign or plaque, readable from its own -z side.
 - GrayboxBuilder.WorldTextMaterial(font, directory): the material world text is drawn with, one per font, saved in the material folder as WorldText.mat for the built-in font and WorldText-<font>.mat for any other.
 - The ITKP/WorldText shader (GrayboxBuilder.WorldTextShader): draws a font texture depth-tested and without writing depth, so walls hide the text; the built-in font shader draws it through walls. Materials made before the rename keep working, since they point at the shader file.
-- ModelSlots.Update (Editor): adds a model slot to assetra.json for every tagged id, with bounds measured from its placeholder in the tag's own space, a placeholder colour and a brief to rewrite; it never removes or overwrites entries.
-- ModelSwap.Apply (Editor): puts each tag's finished model under it as a child named Model and switches the placeholder renderers off, keeping colliders, child transforms and gameplay; running it again changes nothing, and ModelSwap.Restore undoes it.
-- SwappedModel (runtime): the marker on a swapped-in model, with its id and source file.
 - Folders for materials are created through the AssetDatabase, parents included.
 
 **API:**
@@ -1433,10 +1430,6 @@ Build a game's first playable from Unity primitives: stable asset ids on everyth
 | `GrayboxBuilder.WorldTextMaterial(font, directory)` | The depth-tested material for world text, one per font, made once and reused. |
 | `GrayboxBuilder.WorldTextShader` | The depth-tested world text shader of this package, ITKP/WorldText. |
 | `GrayboxBuilder.DefaultMaterialDirectory` | Assets/Materials, where materials are saved unless a folder is passed. |
-| `ModelSlots.Update(libraryPath, roots)` | Adds slots for the tagged ids under the roots to assetra.json and returns what was added. |
-| `ModelSwap.Apply(root)` | Swaps every tag under root whose model exists; the file comes from source.uri in assetra.json or Assets/Models/<id>.glb. |
-| `ModelSwap.Restore(root)` | Removes the swapped models and switches the placeholders back on. |
-| `SwappedModel.Id / Source` | The asset id a swapped-in model fills and the project path of its file. |
 
 **Example:**
 
@@ -1470,7 +1463,6 @@ Requirements:
 
 - Unity 6000.6
 - The Universal Render Pipeline in the project: Mat makes Universal Render Pipeline/Lit materials
-- com.unity.cloud.gltfast in the project for GLB models to import (the swap leaves placeholders without it)
 
 ### 3d-unity-shell
 

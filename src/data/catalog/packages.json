@@ -115,7 +115,7 @@
 			"Placeholders: a box, sphere or capsule with a color, sized to the bounds, shown while loading or when a file is missing.",
 			"Rules per kind: a material needs material, a texture or sound needs source, a model needs source or placeholder.",
 			"An example library with real files: a 1 m crate (GLB), a wood texture (PNG), a footstep (WAV) and a barrel with only a placeholder.",
-			"Production briefs (1.1.0): an asset's production has brief, budget, textureSize, rigged, generator and notes; the library's production has style and workDir. Engines ignore them; 3d-model-tools and 3d-unity-graybox read them.",
+			"Production briefs (1.1.0): an asset's production has brief, budget, textureSize, rigged, generator and notes; the library's production has style and workDir. Engines ignore them; people and agents who make the models read them.",
 			"A 1.1.0 example library with a barrier slot waiting for its model and a rigged runner made with Meshy."
 		],
 		"features": [
@@ -1397,7 +1397,7 @@
 			"3d-asset-schema"
 		],
 		"install": "Unity 6000.6. In Unity, open Window > Package Manager > Add package from git URL and enter https://github.com/IT-Kamianets/3d-unity-graybox.git",
-		"usage": "Add AssetIdTag to anything that will later get a model and set its Id, for example props/chest. In an Editor script that builds a scene, make materials with GrayboxBuilder.Mat, floors and walls with Box, decoration with Prim and signs with Text. Mat saves a material under Assets/Materials (or the folder you pass) and updates it on the next run, and it needs the Universal Render Pipeline. GrayboxBuilder is Editor code; AssetIdTag and the WorldText shader are the runtime part. For models, Tools › ITKP › Models › Update assetra.json from Open Scenes turns every tag into a 3d-asset-schema slot sized to its placeholder, and Swap Placeholders for Models in Open Scenes puts each finished model (Assets/Models/<id>.glb) in place of its primitives.",
+		"usage": "Add AssetIdTag to anything that will later get a model and set its Id, for example props/chest. In an Editor script that builds a scene, make materials with GrayboxBuilder.Mat, floors and walls with Box, decoration with Prim and signs with Text. Mat saves a material under Assets/Materials (or the folder you pass) and updates it on the next run, and it needs the Universal Render Pipeline. GrayboxBuilder is Editor code; AssetIdTag and the WorldText shader are the runtime part.",
 		"current": [
 			"AssetIdTag (runtime): a component with an Id such as monsters/goblin or props/chest, whatever shape draws the object today.",
 			"GrayboxBuilder.Prim(type, name, parent, position, scale, material, keepCollider): a primitive at a local position and scale, with no collider unless asked.",
@@ -1406,9 +1406,6 @@
 			"GrayboxBuilder.Text: a line of text in the world (a TextMesh) for a sign or plaque, readable from its own -z side.",
 			"GrayboxBuilder.WorldTextMaterial(font, directory): the material world text is drawn with, one per font, saved in the material folder as WorldText.mat for the built-in font and WorldText-<font>.mat for any other.",
 			"The ITKP/WorldText shader (GrayboxBuilder.WorldTextShader): draws a font texture depth-tested and without writing depth, so walls hide the text; the built-in font shader draws it through walls. Materials made before the rename keep working, since they point at the shader file.",
-			"ModelSlots.Update (Editor): adds a model slot to assetra.json for every tagged id, with bounds measured from its placeholder in the tag's own space, a placeholder colour and a brief to rewrite; it never removes or overwrites entries.",
-			"ModelSwap.Apply (Editor): puts each tag's finished model under it as a child named Model and switches the placeholder renderers off, keeping colliders, child transforms and gameplay; running it again changes nothing, and ModelSwap.Restore undoes it.",
-			"SwappedModel (runtime): the marker on a swapped-in model, with its id and source file.",
 			"Folders for materials are created through the AssetDatabase, parents included."
 		],
 		"features": [
@@ -1422,9 +1419,7 @@
 			"Escape's scene builder wraps Box, Prim, Mat and Text in one-line helpers, so each room is a few short lines.",
 			"Labels on the cell door and a plaque on a wall are made with GrayboxBuilder.Text, so walls hide them."
 		],
-		"roadmap": [
-			"Swap at run time through 3d-unity-assets, for models loaded from a URL"
-		],
+		"roadmap": [],
 		"related": [
 			"3d-unity-assets",
 			"3d-asset-schema",
@@ -1432,8 +1427,7 @@
 		],
 		"requirements": [
 			"Unity 6000.6",
-			"The Universal Render Pipeline in the project: Mat makes Universal Render Pipeline/Lit materials",
-			"com.unity.cloud.gltfast in the project for GLB models to import (the swap leaves placeholders without it)"
+			"The Universal Render Pipeline in the project: Mat makes Universal Render Pipeline/Lit materials"
 		],
 		"optional": [],
 		"limits": [],
@@ -1469,22 +1463,6 @@
 			{
 				"name": "GrayboxBuilder.DefaultMaterialDirectory",
 				"text": "Assets/Materials, where materials are saved unless a folder is passed."
-			},
-			{
-				"name": "ModelSlots.Update(libraryPath, roots)",
-				"text": "Adds slots for the tagged ids under the roots to assetra.json and returns what was added."
-			},
-			{
-				"name": "ModelSwap.Apply(root)",
-				"text": "Swaps every tag under root whose model exists; the file comes from source.uri in assetra.json or Assets/Models/<id>.glb."
-			},
-			{
-				"name": "ModelSwap.Restore(root)",
-				"text": "Removes the swapped models and switches the placeholders back on."
-			},
-			{
-				"name": "SwappedModel.Id / Source",
-				"text": "The asset id a swapped-in model fills and the project path of its file."
 			}
 		],
 		"example": "using ITKamianets.Engine.Graybox;\nusing ITKamianets.Engine.Graybox.EditorTools;   // in an Editor script\nusing UnityEngine;\n\nvar stone = GrayboxBuilder.Mat(\"Stone\", new Color(0.45f, 0.45f, 0.5f));\nvar wood = GrayboxBuilder.Mat(\"Wood\", new Color(0.5f, 0.35f, 0.2f));\n\nGrayboxBuilder.Box(root, \"Floor\", new Vector3(0f, -0.5f, 0f), new Vector3(20f, 1f, 20f), stone);\n\nvar chest = GrayboxBuilder.Prim(PrimitiveType.Cube, \"Chest\", root,\n    new Vector3(2f, 0.4f, 3f), new Vector3(1f, 0.8f, 0.6f), wood, keepCollider: true);\nchest.AddComponent<AssetIdTag>().Id = \"props/chest\";\n\nGrayboxBuilder.Text(root, \"Sign\", \"CELLS\", new Vector3(0f, 2f, -5f),\n    Quaternion.identity, 0.02f, Color.white);"

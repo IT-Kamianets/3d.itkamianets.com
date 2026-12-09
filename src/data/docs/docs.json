@@ -603,7 +603,7 @@
 					},
 					{
 						"type": "p",
-						"text": "The slot comes first. Before any model exists, the game adds the asset to `assetra.json` (`3d-unity-graybox` does it from the tagged placeholders: Tools › ITKP › Models › Update assetra.json from Open Scenes) and plays with the placeholder in its place. Everything a maker needs is in the slot (`3d-asset-schema` 1.1.0), so every tool works from the same brief:"
+						"text": "The slot comes first. Before any model exists, the game adds the asset to `assetra.json` and plays with the placeholder in its place. Everything a maker needs is in the slot (`3d-asset-schema` 1.1.0), so every tool works from the same brief:"
 					},
 					{
 						"type": "ul",
@@ -623,21 +623,21 @@
 					},
 					{
 						"type": "p",
-						"text": "Each slot has one working folder, `Art/Models/<group>/<name>/` at the repository root: `reference.png` (the image the model is made from), `raw.glb` (the generator's output, untouched) and, if there is one, `<name>.blend`. The `itkp-models` command line from `3d-model-tools` (`npm install -g github:IT-Kamianets/3d-model-tools`) runs the steps that can be automated. Then:"
+						"text": "Each slot has one working folder, `Art/Models/<group>/<name>/` at the repository root: `reference.png` (the image the model is made from), `raw.glb` (the generator's output, untouched) and, if there is one, `<name>.blend`. Then:"
 					},
 					{
 						"type": "ol",
 						"items": [
-							"Reference image. `itkp-models prompt <id>` prints the image prompt: the brief, the style, and one whole object, centered, from a three-quarter front view, on a plain light background, with no ground shadow and no text. Use any image model, for example OpenAI gpt-image, and save the result as `reference.png`. Reject bad images here: this is the cheapest step to redo.",
+							"Reference image. The image prompt is the slot's brief, the style, and one whole object, centered, from a three-quarter front view, on a plain light background, with no ground shadow and no text. Use any image model, for example OpenAI gpt-image (Codex can generate the images straight into the working folders), and save the result as `reference.png`. Reject bad images here: this is the cheapest step to redo.",
 							"3D model. Turn `reference.png` into a model with any tool. Meshy is the suggested one: install it with `npm install -g meshy-cli`, sign in once with `meshy auth login`, then `meshy make` builds a GLB from an image or a prompt (`--dry-run` shows the credit cost first; `meshy make --help` lists the options). Ask for the slot's budget as the polygon target, save the output untouched as `raw.glb`, and note the job in `production.generator`.",
-							"Optimize. `itkp-models optimize <id>` runs Blender headless: it turns the model by `--yaw` so its front is +Z, scales it to fit inside `bounds`, puts it on the slot floor at the slot center, reduces it to the budget, shrinks its textures, exports a GLB with embedded textures to `Assets/Models/<group>/<name>.glb` and sets `source.uri`. Any editor will do if the result passes the check.",
-							"Into the game. In Unity, Tools › ITKP › Models › Swap Placeholders for Models in Open Scenes (`3d-unity-graybox`) puts each model under its tag and switches the primitives off, so colliders and gameplay code stay as they were; scene builders call `ModelSwap.Apply(root)` at the end. GLB files need `com.unity.cloud.gltfast` in the project.",
+							"Optimize. In Blender or any other editor: turn the model so its front is +Z, scale it to fit inside `bounds`, put it on the slot floor at the slot center, reduce it to the budget, shrink its textures, export a GLB with embedded textures to `Assets/Models/<group>/<name>.glb` and set `source.uri`.",
+							"Into the game. The game's scene builder puts each model where its placeholder stands and keeps the placeholder while the model does not exist yet, so colliders and gameplay code stay as they were. GLB files need `com.unity.cloud.gltfast` in the project.",
 							"Into Assetra. Assetra reads `assetra.json` (or `3d-unity-assetra` syncs it), sees the new file and keeps it as the slot's current version."
 						]
 					},
 					{
 						"type": "p",
-						"text": "Characters follow the same steps, but rigging, animations and the animator are separate work after step 3. `itkp-models check` measures every finished model against its slot and exits with an error, so it can run in CI. It fails a model that:"
+						"text": "Characters follow the same steps, but rigging, animations and the animator are separate work after step 3. Check every finished model against its slot before it goes into the game. It fails when it:"
 					},
 					{
 						"type": "ul",
@@ -649,7 +649,7 @@
 					},
 					{
 						"type": "p",
-						"text": "It warns when a model is off center, uses Draco compression, or fills less than 70 percent of the slot along one side: its proportions differ from the slot, so check its front or the slot's bounds. And look at it next to its neighbors in the game, not only on its own."
+						"text": "Look again when a model is off center, uses Draco compression, or fills less than 70 percent of the slot along one side: its proportions differ from the slot, so check its front or the slot's bounds. And look at it next to its neighbors in the game, not only on its own."
 					}
 				]
 			},

@@ -56,7 +56,6 @@ Packages: all `3d-*`. Projects: all games, this site.
   - `Temnorid`, `Lords` or other game names inside `3d-*` packages;
   - device input (`Keyboard.`, `Mouse.`, `Touchscreen.`, `Input.Get`) outside `3d-unity-input`;
   - games whose manifest has an unpinned engine URL.
-- [ ] Run `itkp-models check` on each game's `assetra.json` in CI.
 
 ## Roadmap 4: Game code out of the engine
 
@@ -77,7 +76,6 @@ Packages: `3d-unity-scene`, `3d-unity-assets`, `3d-unity-save`, `3d-unity-invent
 - [x] scene, assets, save, inventory: read `schemaVersion`; refuse or warn on an unknown major version; keep the source version when writing.
 - [ ] assets: add the 3d-asset-schema 1.1.0 `production` blocks (asset and library) to the C# models.
 - [x] save: validate `gameId` and slot against the schema pattern (no `../`), compare them on read, require `schemaVersion`, refuse a non-object payload.
-- [ ] graybox: `ModelSlots` validates ids against the AssetId pattern and writes the real placeholder shape.
 - [x] inventory: null-guard `FromData`, check `schemaVersion`.
 - [ ] Schema round-trip tests: every example document loads and saves back unchanged.
 - [ ] Check model orientation across engines with one asymmetric asset (glTFast flips X, the scene loader flips Z).
