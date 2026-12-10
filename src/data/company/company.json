@@ -24,11 +24,13 @@
 	"pageSeo": {
 		"/development": {
 			"title": "Відкрита розробка",
-			"description": "Дорожні карти, пакети та тижневий план розробки 3D-рушія: голосуйте, коментуйте та пропонуйте свої ідеї."
+			"description": "Дорожні карти, пакети та тижневий план розробки 3D-рушія: голосуйте, коментуйте та пропонуйте свої ідеї.",
+			"image": "https://3d.itkamianets.com/seo/pages/development.jpg"
 		},
 		"/pitch": {
 			"title": "Презентація",
-			"description": "Презентація IT Kamianets 3D Engine: пакети, схема сцени та конструктори ігор."
+			"description": "Презентація IT Kamianets 3D Engine: пакети, схема сцени та конструктори ігор.",
+			"image": "https://3d.itkamianets.com/seo/pages/pitch.jpg"
 		},
 		"/packages": {
 			"title": "Пакети",
@@ -63,7 +65,7 @@
 		"/docs/development-phases": {
 			"title": "Етапи розробки",
 			"description": "Чотири етапи, за які гра на IT Kamianets 3D Engine отримує моделі: план, референсні зображення, 3D-моделі та інтеграція в гру.",
-			"image": "https://3d.itkamianets.com/seo/docs.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/docs--development-phases.jpg"
 		},
 		"/docs/examples": {
 			"title": "Приклади",
@@ -138,178 +140,207 @@
 		"/packages/3d-asset-schema": {
 			"title": "3d-asset-schema",
 			"description": "Що це за речі: моделі, матеріали, текстури та звуки, описані як бібліотеки ассетів у JSON.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-asset-schema.jpg"
 		},
 		"/packages/3d-network-schema": {
 			"title": "3d-network-schema",
 			"description": "Що відбувається між гравцями: сесії мультиплеєра, повідомлення, результати й повтори у JSON.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-network-schema.jpg"
 		},
 		"/packages/3d-unity-input": {
 			"title": "3d-unity-input",
 			"description": "Один набір дій вводу для клавіатури й миші, геймпада, сенсорного екрана та VR-контролерів.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-input.jpg"
 		},
 		"/packages/3d-unity-character": {
 			"title": "3d-unity-character",
 			"description": "Спільний рушій персонажа: ходьба, біг, стрибки, присідання, схили та сходинки для будь-якої камери.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-character.jpg"
 		},
 		"/packages/3d-unity-audio": {
 			"title": "3d-unity-audio",
 			"description": "Позиційний 3D-звук, звукові події з варіаціями, кроки за поверхнею, групи гучності та музика.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-audio.jpg"
 		},
 		"/packages/3d-unity-firebase": {
 			"title": "3d-unity-firebase",
 			"description": "Firebase через REST API: вхід, профілі гравців, збережений прогрес і збережені сцени.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-firebase.jpg"
 		},
 		"/packages/3d-unity-assetra": {
 			"title": "3d-unity-assetra",
 			"description": "Спільна бібліотека 3D-моделей: перегляд і публікація моделей в Assetra з метаданими, прочитаними з Unity.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-assetra.jpg"
 		},
 		"/packages/3d-unity-network": {
 			"title": "3d-unity-network",
 			"description": "Мультиплеєр у реальному часі на Netcode: сесії, персонажі під контролем сервера, повідомлення за схемою.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-network.jpg"
 		},
 		"/packages/3d-constructor-character-view-camera": {
 			"title": "3d-constructor-character-view-camera",
 			"description": "Камера від першої та третьої особи, що стежить за персонажем і визначає, куди дивиться гравець.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-constructor-character-view-camera.jpg"
 		},
 		"/packages/3d-constructor-character-view-controls": {
 			"title": "3d-constructor-character-view-controls",
 			"description": "Перетворює ввід гравця на команди персонажа: вперед там, куди дивиться камера, а погляд повертає персонажа.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-constructor-character-view-controls.jpg"
 		},
 		"/packages/3d-constructor-vr-controls": {
 			"title": "3d-constructor-vr-controls",
 			"description": "Перетворює XR-контролери на команди персонажа: ходьба за головою, поворот стіком, справжнє присідання та промінь прицілювання руки.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-constructor-vr-controls.jpg"
 		},
 		"/packages/3d-constructor-character-view-template": {
 			"title": "3d-constructor-character-view-template",
 			"description": "Стартовий Unity-проєкт для ігор від першої та третьої особи з тестовим рівнем і готовим персонажем.",
-			"image": "https://3d.itkamianets.com/seo/packages.jpg"
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-constructor-character-view-template.jpg"
 		},
 		"/packages/3d-unity-ui": {
 			"title": "3d-unity-ui",
-			"description": "Помічники для екранів гри в коді на uGUI: панелі, написи, шкали, кнопки та система подій, підключена до вводу рушія."
+			"description": "Помічники для екранів гри в коді на uGUI: панелі, написи, шкали, кнопки та система подій, підключена до вводу рушія.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-ui.jpg"
 		},
 		"/packages/3d-unity-save": {
 			"title": "3d-unity-save",
-			"description": "Локальні збереження гри в JSON з версіями: безпечний запис, резервна копія та зрозумілий результат для пошкодженого чи новішого файлу."
+			"description": "Локальні збереження гри в JSON з версіями: безпечний запис, резервна копія та зрозумілий результат для пошкодженого чи новішого файлу.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-save.jpg"
 		},
 		"/packages/3d-unity-synth": {
 			"title": "3d-unity-synth",
-			"description": "Процедурний звук для Unity: кліпи з хвиль і шуму та звукова дошка з гучністю й ambience, щоб гра обійшлася без аудіофайлів."
+			"description": "Процедурний звук для Unity: кліпи з хвиль і шуму та звукова дошка з гучністю й ambience, щоб гра обійшлася без аудіофайлів.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-synth.jpg"
 		},
 		"/packages/3d-unity-graybox": {
 			"title": "3d-unity-graybox",
-			"description": "Прототип гри з примітивів Unity: стабільні id ассетів, матеріали, текст у світі з перевіркою глибини та помічники для редактора."
+			"description": "Прототип гри з примітивів Unity: стабільні id ассетів, матеріали, текст у світі з перевіркою глибини та помічники для редактора.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-graybox.jpg"
 		},
 		"/packages/3d-unity-shell": {
 			"title": "3d-unity-shell",
-			"description": "Екрани, спільні для ігор Temnorid: заставка, головний екран, вхід, лобі, профіль і верхня та нижня панелі в грі."
+			"description": "Екрани, спільні для ігор Temnorid: заставка, головний екран, вхід, лобі, профіль і верхня та нижня панелі в грі.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-shell.jpg"
 		},
 		"/packages/3d-unity-account": {
 			"title": "3d-unity-account",
-			"description": "Акаунт гравця з Lords у кожній грі: вхід як гість або через Google за REST API Firebase, без Firebase SDK."
+			"description": "Акаунт гравця з Lords у кожній грі: вхід як гість або через Google за REST API Firebase, без Firebase SDK.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-account.jpg"
 		},
 		"/packages/3d-unity-update": {
 			"title": "3d-unity-update",
-			"description": "Тримає гру на найновішому релізі GitHub: перевіряє нову версію і тихо встановлює її у Windows."
+			"description": "Тримає гру на найновішому релізі GitHub: перевіряє нову версію і тихо встановлює її у Windows.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-update.jpg"
 		},
 		"/packages/3d-unity-net": {
 			"title": "3d-unity-net",
-			"description": "Невеликий шар мультиплеєра над Netcode for GameObjects: хост або приєднання за адресою чи онлайн-кодом, пози й сутності."
+			"description": "Невеликий шар мультиплеєра над Netcode for GameObjects: хост або приєднання за адресою чи онлайн-кодом, пози й сутності.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-net.jpg"
 		},
 		"/packages/3d-unity-combat": {
 			"title": "3d-unity-combat",
-			"description": "Загальна бойова система для Unity: здоровʼя з подіями шкоди й смерті, команди, снаряди та ближні атаки в конусі й за радіусом."
+			"description": "Загальна бойова система для Unity: здоровʼя з подіями шкоди й смерті, команди, снаряди та ближні атаки в конусі й за радіусом.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-combat.jpg"
 		},
 		"/packages/3d-unity-feedback": {
 			"title": "3d-unity-feedback",
-			"description": "Дешевий візуальний відгук для боїв із примітивів Unity: імпульси, кільця, попередження на підлозі та смужка здоровʼя над персонажем."
+			"description": "Дешевий візуальний відгук для боїв із примітивів Unity: імпульси, кільця, попередження на підлозі та смужка здоровʼя над персонажем.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-feedback.jpg"
 		},
 		"/packages/3d-unity-ai": {
 			"title": "3d-unity-ai",
-			"description": "Загальні боти для Unity: помічають ціль, женуться за нею NavMesh, атакують, кидають погоню й патрулюють, а налаштування лишаються за грою."
+			"description": "Загальні боти для Unity: помічають ціль, женуться за нею NavMesh, атакують, кидають погоню й патрулюють, а налаштування лишаються за грою.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-ai.jpg"
 		},
 		"/packages/3d-unity-inventory": {
 			"title": "3d-unity-inventory",
-			"description": "Контейнери предметів для Unity: стеки за id, ліміти слотів і стеків, перенесення між контейнерами та переносні дані за 3d-inventory-schema."
+			"description": "Контейнери предметів для Unity: стеки за id, ліміти слотів і стеків, перенесення між контейнерами та переносні дані за 3d-inventory-schema.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-inventory.jpg"
 		},
 		"/packages/3d-save-schema": {
 			"title": "3d-save-schema",
-			"description": "Конверт збереження гри у форматі JSON Schema: gameId, слот, час запису, версія даних і власний payload гри без привʼязки до рушія."
+			"description": "Конверт збереження гри у форматі JSON Schema: gameId, слот, час запису, версія даних і власний payload гри без привʼязки до рушія.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-save-schema.jpg"
 		},
 		"/packages/3d-inventory-schema": {
 			"title": "3d-inventory-schema",
-			"description": "Схема контейнера предметів у JSON Schema: кількість слотів, ліміт стеку й список предметів за id та загальною кількістю, без привʼязки до рушія."
+			"description": "Схема контейнера предметів у JSON Schema: кількість слотів, ліміт стеку й список предметів за id та загальною кількістю, без привʼязки до рушія.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-inventory-schema.jpg"
 		},
 		"/packages/3d-unity-fixed-camera": {
 			"title": "3d-unity-fixed-camera",
-			"description": "Пакет Unity для фіксованих кінематографічних ракурсів камери: коробки з пріоритетом і гістерезисом, склейка чи перехід та крупні плани."
+			"description": "Пакет Unity для фіксованих кінематографічних ракурсів камери: коробки з пріоритетом і гістерезисом, склейка чи перехід та крупні плани.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-fixed-camera.jpg"
 		},
 		"/packages/3d-unity-topdown-camera": {
 			"title": "3d-unity-topdown-camera",
-			"description": "Пакет Unity з камерою згори для стратегій: панорамування клавішами чи краєм екрана, масштаб коліщатком, межі карти та точка на землі під курсором."
+			"description": "Пакет Unity з камерою згори для стратегій: панорамування клавішами чи краєм екрана, масштаб коліщатком, межі карти та точка на землі під курсором.",
+			"image": "https://3d.itkamianets.com/seo/pages/packages--3d-unity-topdown-camera.jpg"
 		},
 		"/applications": {
 			"title": "Застосунки",
-			"description": "Ігри на 3D-рушії IT Kamianets: Math Runner, KP Paintball Arena та ігри Темнороду. Пакети, конструктори та платформи кожної гри."
+			"description": "Ігри на 3D-рушії IT Kamianets: Math Runner, KP Paintball Arena та ігри Темнороду. Пакети, конструктори та платформи кожної гри.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications.jpg"
 		},
 		"/applications/arena": {
 			"title": "Темнорід: Арена",
-			"description": "Вийдіть на кам’яне подвір’я проти п’яти ботів і бийтеся зброєю та стихійною магією. Щоперіоду найкращий боєць кожного класу стає його Героєм."
+			"description": "Вийдіть на кам’яне подвір’я проти п’яти ботів і бийтеся зброєю та стихійною магією. Щоперіоду найкращий боєць кожного класу стає його Героєм.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--arena.jpg"
 		},
 		"/applications/caravan-guard": {
 			"title": "Темнорід: Охорона каравану",
-			"description": "На дорозі чатують розбійники, степові вершники та вовки. Розставте охорону на маршруті, посильте тих, хто важливий, і доведіть вози додому."
+			"description": "На дорозі чатують розбійники, степові вершники та вовки. Розставте охорону на маршруті, посильте тих, хто важливий, і доведіть вози додому.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--caravan-guard.jpg"
 		},
 		"/applications/conquest": {
 			"title": "Темнорід: Завоювання",
-			"description": "Війни за території та захоплення поселень. Особисто ведіть штурм села, бийтеся з вартою та Лордом і захищайте власні землі."
+			"description": "Війни за території та захоплення поселень. Особисто ведіть штурм села, бийтеся з вартою та Лордом і захищайте власні землі.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--conquest.jpg"
 		},
 		"/applications/craft": {
 			"title": "Темнорід: Ремесло",
-			"description": "Розбудовуйте садибу, збирайте деревину, камінь і руду, робіть інструменти, зброю та обладунки. Усе зібране потрапляє до того самого запасу, що й у Лордах."
+			"description": "Розбудовуйте садибу, збирайте деревину, камінь і руду, робіть інструменти, зброю та обладунки. Усе зібране потрапляє до того самого запасу, що й у Лордах.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--craft.jpg"
 		},
 		"/applications/detective": {
 			"title": "Темнорід: Детектив",
-			"description": "Зникло зерно, а нічний сторож мертвий. Огляньте місця, розпитайте селян, порівняйте їхні слова зі знахідками та зробіть доповідь. Хибна доповідь теж є звичайним фіналом."
+			"description": "Зникло зерно, а нічний сторож мертвий. Огляньте місця, розпитайте селян, порівняйте їхні слова зі знахідками та зробіть доповідь. Хибна доповідь теж є звичайним фіналом.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--detective.jpg"
 		},
 		"/applications/dungeons": {
 			"title": "Темнорід: Підземелля",
-			"description": "Досліджуйте небезпечні руїни, бийтеся з чудовиськами, перемагайте босів і знаходьте рідкісні скарби та артефакти для своїх героїв."
+			"description": "Досліджуйте небезпечні руїни, бийтеся з чудовиськами, перемагайте босів і знаходьте рідкісні скарби та артефакти для своїх героїв.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--dungeons.jpg"
 		},
 		"/applications/escape": {
 			"title": "Темнорід: Втеча",
-			"description": "Розвідника замкнули в камері під вартовою вежею. Жодної зброї та боїв: читайте підказки, розв’яжіть три головоломки, прослизніть повз вартового й вийдіть через службову браму."
+			"description": "Розвідника замкнули в камері під вартовою вежею. Жодної зброї та боїв: читайте підказки, розв’яжіть три головоломки, прослизніть повз вартового й вийдіть через службову браму.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--escape.jpg"
 		},
 		"/applications/hippodrome": {
 			"title": "Темнорід: Іподром",
-			"description": "Розводьте й тренуйте коней і виводьте їх на трек. Швидкість, витривалість і норов коня разом із вашим відчуттям темпу вирішують, хто першим перетне фініш."
+			"description": "Розводьте й тренуйте коней і виводьте їх на трек. Швидкість, витривалість і норов коня разом із вашим відчуттям темпу вирішують, хто першим перетне фініш.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--hippodrome.jpg"
 		},
 		"/applications/legends": {
 			"title": "Темнорід: Легенди",
-			"description": "Серія окремих історій у жанрах екшену, пригод і горору виживання. Перше демо, «Покинуте село», триває приблизно 15–20 хвилин."
+			"description": "Серія окремих історій у жанрах екшену, пригод і горору виживання. Перше демо, «Покинуте село», триває приблизно 15–20 хвилин.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--legends.jpg"
 		},
 		"/applications/master": {
 			"title": "Темнорід: Майстер",
-			"description": "Гра про кар’єру в майстерні: беріть замовлення в стайні, писарні, кузні, майстерні, на кухні, у кравця чи травника, виконуйте кілька кроків власноруч і отримуйте плату за якість роботи."
+			"description": "Гра про кар’єру в майстерні: беріть замовлення в стайні, писарні, кузні, майстерні, на кухні, у кравця чи травника, виконуйте кілька кроків власноруч і отримуйте плату за якість роботи.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--master.jpg"
 		},
 		"/applications/math-runner": {
 			"title": "Математичний забіг",
-			"description": "Дитина біжить міською вулицею. Над доріжкою з’являється математичне питання, а три табло з відповідями перекривають смуги: забігайте в смугу з правильною відповіддю, перестрибуйте перешкоди або прослизайте під ними."
+			"description": "Дитина біжить міською вулицею. Над доріжкою з’являється математичне питання, а три табло з відповідями перекривають смуги: забігайте в смугу з правильною відповіддю, перестрибуйте перешкоди або прослизайте під ними.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--math-runner.jpg"
 		},
 		"/applications/paintball": {
 			"title": "KP Paintball Arena",
-			"description": "Командний 3D-шутер на вигаданій пейнтбольній арені в Кам’янці-Подільському. Оберіть червоних або синіх і першими наберіть 10 очок проти ботів."
+			"description": "Командний 3D-шутер на вигаданій пейнтбольній арені в Кам’янці-Подільському. Оберіть червоних або синіх і першими наберіть 10 очок проти ботів.",
+			"image": "https://3d.itkamianets.com/seo/pages/applications--paintball.jpg"
 		}
 	},
 	"structuredData": {
