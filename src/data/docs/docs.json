@@ -126,7 +126,7 @@
 					},
 					{
 						"type": "p",
-						"text": "A starter is an empty Unity project (Universal 3D template, Unity 6000.6) plus what every game needs from day one:"
+						"text": "A starter is an empty Unity project (Universal 3D template, Unity 6000.7) plus what every game needs from day one:"
 					},
 					{
 						"type": "ul",
@@ -148,7 +148,7 @@
 					{
 						"type": "ol",
 						"items": [
-							"In Unity Hub choose Add, select your game’s folder and open it with Unity 6000.6. The first import takes a minute; `Library/` is rebuilt locally and never committed.",
+							"In Unity Hub choose Add, select your game’s folder and open it with Unity 6000.7. The first import takes a minute; `Library/` is rebuilt locally and never committed.",
 							"In Project Settings › Player, set Product Name and the application identifier (`com.itkamianets.<game>`).",
 							"The project has no project-wide input actions asset on purpose: all input comes from `3d-unity-input`."
 						]
@@ -291,7 +291,7 @@
 					{
 						"type": "ul",
 						"items": [
-							"Unity 6000.6",
+							"Unity 6000.7",
 							"Git installed, so Unity can fetch packages by URL",
 							"For room scanning with `3d-unity-spatial`: the Meta XR MR Utility Kit (`com.meta.xr.mrutilitykit`)",
 							"For `3d-unity-firebase`: no Firebase SDK; it uses Firebase’s REST API with your project’s `google-services.json`"
@@ -299,7 +299,7 @@
 					},
 					{
 						"type": "p",
-						"text": "Recommended editor: Unity 6000.6.12f1. The engine packages and our games are built and tested on it, so using the same version keeps your project aligned with them. This is a suggestion, not a requirement: any Unity 6000.6 editor works, and a different version is at your own risk."
+						"text": "Recommended editor: Unity 6000.7.1f1. The engine packages are tested on it, so using the same version keeps your project aligned with them. This is a suggestion, not a requirement: any Unity 6000.7 editor works, and a different version is at your own risk."
 					},
 					{
 						"type": "p",

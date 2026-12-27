@@ -25,7 +25,7 @@ Each layer uses only the layers above it in this list. Game rules never go into 
 
 **Add a package to an existing Unity project.** In Unity, `Window › Package Manager › + › Add package from git URL`, then paste the package's git URL. Add its dependencies first: each package below lists its install order. The URLs below are pinned to each package's release tag (`#vX.Y.Z`); a package without a tag yet has a plain URL, which follows `master`. Every package also declares its engine dependencies in `package.json`, so once the packages are on the OpenUPM registry (scope `com.itkamianets`, coming soon) Unity resolves the whole tree.
 
-**Recommended Unity version: 6000.6.12f1.** The engine packages and the games built on them are tested on this editor, so using it keeps your project aligned with them. It is a suggestion, not a requirement: any Unity 6000.6 editor works, and a different version is at your own risk.
+**Recommended Unity version: 6000.7.1f1.** The engine packages are tested on this editor, so using it keeps your project aligned with them. It is a suggestion, not a requirement: any Unity 6000.7 editor works, and a different version is at your own risk.
 
 **Name your own packages** `<game>-<part>`, with the Unity package id `com.itkamianets.<game>-<part>`. A new game usually starts with the interface (`<game>-menus`, `<game>-hud`) and the gameplay (`<game>-core`, `<game>-maps`). A package that more than one game could use belongs in the engine instead.
 
@@ -743,7 +743,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 ### 3d-unity-scene
 
@@ -819,7 +819,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.nuget.newtonsoft-json 3.2.2, resolved by the Package Manager
 - com.unity.modules.physics 1.0.0, resolved by the Package Manager
 
@@ -908,7 +908,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.inputsystem 1.20.0, resolved by the Package Manager
 - com.unity.ugui 2.6.0, resolved by the Package Manager
 - com.unity.modules.xr 1.0.0, resolved by the Package Manager
@@ -990,7 +990,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.physics 1.0.0, resolved by the Package Manager
 
 ### 3d-unity-assets
@@ -1068,7 +1068,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.nuget.newtonsoft-json 3.2.2, resolved by the Package Manager
 - com.unity.modules.unitywebrequest 1.0.0, resolved by the Package Manager
 - com.unity.modules.unitywebrequesttexture 1.0.0, resolved by the Package Manager
@@ -1149,7 +1149,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.audio 1.0.0, resolved by the Package Manager
 
 Optional:
@@ -1236,7 +1236,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.ugui 2.6.0, resolved by the Package Manager
 - com.unity.inputsystem 1.20.0, resolved by the Package Manager
 
@@ -1315,7 +1315,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.nuget.newtonsoft-json 3.2.2, resolved by the Package Manager
 
 ### 3d-unity-synth
@@ -1388,7 +1388,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 ### 3d-unity-graybox
 
@@ -1461,7 +1461,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - The Universal Render Pipeline in the project: Mat makes Universal Render Pipeline/Lit materials
 
 ### 3d-unity-shell
@@ -1561,7 +1561,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.ugui 2.6.0, resolved by the Package Manager
 - com.unity.inputsystem 1.20.0, resolved by the Package Manager
 
@@ -1652,7 +1652,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.unitywebrequest 1.0.0, resolved by the Package Manager
 - com.unity.modules.jsonserialize 1.0.0, resolved by the Package Manager
 - com.unity.nuget.newtonsoft-json 3.2.2, resolved by the Package Manager
@@ -1735,7 +1735,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.unitywebrequest 1.0.0, resolved by the Package Manager
 - com.unity.modules.jsonserialize 1.0.0, resolved by the Package Manager
 
@@ -1816,7 +1816,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.netcode.gameobjects 2.9.2, resolved by the Package Manager
 - com.unity.services.multiplayer 2.4.1, resolved by the Package Manager
 
@@ -1895,7 +1895,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.physics 1.0.0, resolved by the Package Manager
 
 ### 3d-unity-spatial
@@ -1963,7 +1963,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 Optional:
 
@@ -2043,7 +2043,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.inputsystem 1.20.0, resolved by the Package Manager
 - com.unity.ugui 2.6.0, resolved by the Package Manager
 - com.unity.modules.xr 1.0.0, resolved by the Package Manager
@@ -2117,7 +2117,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.nuget.newtonsoft-json 3.2.2, resolved by the Package Manager
 - com.unity.modules.unitywebrequest 1.0.0, resolved by the Package Manager
 
@@ -2191,7 +2191,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.nuget.newtonsoft-json 3.2.2, resolved by the Package Manager
 - com.unity.modules.unitywebrequest 1.0.0, resolved by the Package Manager
 
@@ -2271,7 +2271,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.netcode.gameobjects 2.13.3, resolved by the Package Manager
 - com.unity.nuget.newtonsoft-json 3.2.2, resolved by the Package Manager
 
@@ -2343,7 +2343,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.physics 1.0.0, resolved by the Package Manager
 
 ### 3d-unity-feedback
@@ -2402,7 +2402,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 ### 3d-unity-ai
 
@@ -2477,7 +2477,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.ai 1.0.0, resolved by the Package Manager
 - com.unity.modules.physics 1.0.0, resolved by the Package Manager
 
@@ -2554,7 +2554,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 ## Constructor
 
@@ -2631,7 +2631,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.modules.physics 1.0.0, resolved by the Package Manager
 
 Optional:
@@ -2705,7 +2705,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 Optional:
 
@@ -2776,7 +2776,7 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 ### 3d-constructor-character-view-template
 
@@ -2793,11 +2793,11 @@ Starter Unity project for first- and third-person games with a test level and a 
 
 **Purpose.** A new game starts from this template, not from an empty project. The engine packages, the character, the camera and the controls are already set up, so the team writes only what makes the game unique: rules, levels and art. It holds no game code: everything that moves the player lives in packages, so a game gets fixes by updating package versions.
 
-**Usage.** Copy the repository into a folder named after the game and open it with Unity 6000.6. Press Play in the Playground scene to try the controls in first and third person. Rename the product and package identifier, then build levels and the player's look on top of Player.prefab and add the game's own packages next to the engine ones.
+**Usage.** Copy the repository into a folder named after the game and open it with Unity 6000.7. Press Play in the Playground scene to try the controls in first and third person. Rename the product and package identifier, then build levels and the player's look on top of Player.prefab and add the game's own packages next to the engine ones.
 
 **Includes:**
 
-- Unity 6000.6 project with URP and PC and mobile render settings.
+- Unity 6000.7 project with URP and PC and mobile render settings.
 - Packages/manifest.json lists every com.itkamianets package by git URL, including indirect ones.
 - Playground scene: steps, a walkable 30° ramp, a 60° ramp that slides, a low tunnel to crouch through, a wall for camera collision, a crate and a platform to jump on.
 - Player.prefab: CharacterController, CharacterMotor and CharacterViewControls with a capsule body and a nose that shows the facing.
@@ -2835,7 +2835,7 @@ Starter Unity project for first- and third-person games with a test level and a 
 
 **Install:**
 
-This is a Unity project, not a package. Clone https://github.com/IT-Kamianets/3d-constructor-character-view-template.git into a folder named after the game (or use it as a GitHub template) and remove its .git folder. Open it with Unity 6000.6 through Unity Hub, Add project from disk. Rename Company Name, Product Name and the package identifier in Project Settings, Player, then press Play in Playground.
+This is a Unity project, not a package. Clone https://github.com/IT-Kamianets/3d-constructor-character-view-template.git into a folder named after the game (or use it as a GitHub template) and remove its .git folder. Open it with Unity 6000.7 through Unity Hub, Add project from disk. Rename Company Name, Product Name and the package identifier in Project Settings, Player, then press Play in Playground.
 
 ### 3d-unity-fixed-camera
 
@@ -2911,7 +2911,7 @@ No engine packages to add first.
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 
 ### 3d-unity-topdown-camera
 
@@ -2984,5 +2984,5 @@ Unity does not resolve git dependencies of a git package, so add these first, in
 
 Requirements:
 
-- Unity 6000.6
+- Unity 6000.7
 - com.unity.inputsystem 1.20.0, resolved by the Package Manager
